@@ -1,0 +1,136 @@
+/* src/css/IfscDashboard.css */
+
+.ifsc-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, #eef2f3, #d9e4f5);
+  font-family: "Inter", sans-serif;
+  padding: 30px 20px;
+}
+
+.ifsc-header {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.ifsc-header h2 {
+  font-size: 24px;
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+.logout-btn {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #c0392b;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  outline: none;
+  text-transform: uppercase;
+}
+
+.search-box input:focus {
+  border-color: #4a90e2;
+}
+
+.search-box button {
+  padding: 12px 20px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #357abd;
+}
+
+.error-text {
+  color: #e74c3c;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+.results-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.card h4 {
+  margin-bottom: 8px;
+  color: #2c3e50;
+}
+
+.card p {
+  margin: 4px 0;
+  color: #34495e;
+  font-size: 14px;
+}
+
+.services {
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .ifsc-header h2 {
+    font-size: 20px;
+  }
+
+  .search-box input, .search-box button {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+
+  .card p {
+    font-size: 13px;
+  }
+}
